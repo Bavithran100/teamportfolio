@@ -1,5 +1,5 @@
 import React from 'react';
-import profileImage from '../assets/image_portfolio.jpg';
+import B from '../assets/B.jpg';
 import linkedinImage from '../assets/linkedin_image11.jpg';
 import githubImage from '../assets/github.jpg';
 import twitterImage from '../assets/twitter_image.jpg';
@@ -10,16 +10,17 @@ function Home() {
     <section id="home" className="hero-section fade-in">
       <div className="hero-image">
         {/* Placeholder for profile image */} 
-        <img src={profileImage} alt="Profile" />
+        <img src={B} alt="Profile Image" />
       </div>
       <div className="hero-text">
-        <h1>Hi, It's <span className="highlight">Bavithran</span></h1>
-        <h2>I'm a <span className="highlight">MERN Stack Developer</span></h2>
-        <h3 >Full Stack Developer | UI/UX Designer</h3>
+        <h1>Hi, we're<span className="highlight">Team variable</span></h1>
+        <h2>we're <span className="highlight">full Stack Developers</span></h2>
+        <h3 >Full Stack Developers | UI/UX Designers|Meme creators</h3>
         <p className="glow-red">
-          I craft full-stack web applications with clean code, intuitive design, and scalable architecture.  
-          My passion lies in building seamless user experiences using React for the frontend and Node.js with MongoDB on the backend.  
-          I constantly strive to learn new technologies and bring innovative ideas to life through code.
+          we craft full-stack web applications with clean code, intuitive design, and scalable architecture.  
+          Our passion lies in building seamless user experiences using React for the frontend and Node.js with MongoDB on the backend.  
+          We constantly strive to learn new technologies and bring innovative ideas to life through code.we represnt 
+          realities through intresting memes
         </p>
         
        

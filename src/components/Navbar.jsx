@@ -15,7 +15,7 @@ function Navbar({ currentSection }) {
 
   return (
     <nav className="navbar">
-      <div className="logo glow-red">Bavithran</div>
+      <div className="logo glow-red">Team varibles</div>
       <ul className="nav-links">
         <li>
           <a

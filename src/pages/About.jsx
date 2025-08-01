@@ -3,7 +3,7 @@ import React from 'react';
 function About() {
   return (<>
   <section id="about" className="section fade-in">
-   <h1 className="about-title glow-red">About me</h1>
+   <h1 className="about-title glow-red">About us</h1>
   
     
     <section id="about" className="section fade-in about-section">
@@ -12,10 +12,11 @@ function About() {
       <div className="red-box">
         <div className="icon">📖</div>
         <h2 className="glow-red">Introduction</h2>
-        <p>Hi, I'm Bavithran 👋  
-I'm a passionate Full Stack Developer with strong problem-solving skills and a keen interest in building responsive, user-friendly web applications. I specialize in the MERN stack (MongoDB, Express, React, Node.js) and Django, and I love crafting clean UI experiences and efficient backend systems.
-
-Currently pursuing my B.E in Electronics and Communication Engineering, I bring both technical curiosity and a creative approach to every project. My goal is to become a well-rounded developer who builds impactful solutions for real-world problems.</p>
+        <p>
+          we're bavithran ,Barath,Bala representing team variables,
+          we're a group of three friends who are passionate about coding , problem solving
+          and we code for fun!!!!
+ </p>
       </div>
       <div className="red-box">
         <div className="icon">💼</div>
